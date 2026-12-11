@@ -26,39 +26,78 @@
         </div>
       </header>
 
-      <div class="link-tree-container">
-        <a href="https://www.linkedin.com/in/roman-guerin/" target="_blank" class="link-tree-btn">
-          <span>LinkedIn</span>
-          <img src="assets/linkedin.svg" alt="LinkedIn" class="social-icon-img" />
-        </a>
+      <div class="linktree-split">
+        <div class="link-tree-container">
+          <a href="https://www.linkedin.com/in/roman-guerin/" target="_blank" class="link-tree-btn">
+            <span>LinkedIn</span>
+            <img src="assets/linkedin.svg" alt="LinkedIn" class="social-icon-img" />
+          </a>
 
-        <a href="https://github.com/nyukiland" target="_blank" class="link-tree-btn">
-          <span>GitHub</span>
-          <img src="assets/github.svg" alt="GitHub" class="social-icon-img" />
-        </a>
+          <a href="https://github.com/nyukiland" target="_blank" class="link-tree-btn">
+            <span>GitHub</span>
+            <img src="assets/github.svg" alt="GitHub" class="social-icon-img" />
+          </a>
 
-        <a href="https://nyukiland.itch.io/" target="_blank" class="link-tree-btn">
-          <span>Itch.io</span>
-          <img src="assets/itch.svg" alt="Itch.io" class="social-icon-img" />
-        </a>
+          <a href="https://nyukiland.itch.io/" target="_blank" class="link-tree-btn">
+            <span>Itch.io</span>
+            <img src="assets/itch.svg" alt="Itch.io" class="social-icon-img" />
+          </a>
 
-        <a href="cv.html" class="link-tree-btn">
-          <span>Resume</span>
-          <img src="assets/doc.svg" alt="CV" class="social-icon-img" />
-        </a>
+          <a href="cv.html" class="link-tree-btn">
+            <span>Resume</span>
+            <img src="assets/doc.svg" alt="CV" class="social-icon-img" />
+          </a>
+        </div>
+
+        <aside class="games-showcase" aria-label="Itch.io Games">
+          <span class="games-label">Playable Games</span>
+          <div class="games-viewport">
+            <div class="games-track" id="games-track">
+              <div class="games-group">
+                <a href="https://kahnetop.itch.io/storygami" target="_blank" class="game-card">
+                  <img src="assets/StoryGami.png" alt="Storygami" />
+                  <div class="game-card-info">
+                    <span class="game-tag">C# / Unity</span>
+                    <h3>Storygami</h3>
+                  </div>
+                </a>
+
+                <a href="https://gigot.itch.io/cluster71" target="_blank" class="game-card">
+                  <img src="assets/Cluster.png" alt="Cluster" />
+                  <div class="game-card-info">
+                    <span class="game-tag">C# / Unity</span>
+                    <h3>Cluster</h3>
+                  </div>
+                </a>
+
+                <a href="https://gigot.itch.io/herringen" target="_blank" class="game-card">
+                  <img src="assets/Herringen.png" alt="Herringen" />
+                  <div class="game-card-info">
+                    <span class="game-tag">C# / Unity</span>
+                    <h3>Herringen</h3>
+                  </div>
+                </a>
+
+                <a href="https://kahnetop.itch.io/bird" target="_blank" class="game-card">
+                  <img src="assets/Bird.png" alt="Bird" />
+                  <div class="game-card-info">
+                    <span class="game-tag">C++ / Unreal</span>
+                    <h3>Bird</h3>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </aside>
       </div>
-
-        <div class="back-home-wrapper">
-        <a href="index.html" class="back-home-btn">
-          <svg viewBox="0 0 24 24">
-            <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z" />
-          </svg>
-          Back to Portfolio
-        </a>
-      </div>
+    </main>
 
     <script src="js/background.js"></script>
-    <script src="js/ui.js"></script>
     <script src="js/nav.js"></script>
+    <script>
+      const track = document.getElementById("games-track");
+      const group = track.querySelector(".games-group");
+      track.appendChild(group.cloneNode(true));
+    </script>
   </body>
 </html>

@@ -10,11 +10,10 @@ class TopNav extends HTMLElement
                 <span></span>
               </button>
               <nav class="dropdown" id="dropdown-menu">
-                <a href="index.html">Home</a>
+                <a href="linktree.html">Home</a>
                 <a href="infiniteflower.html">Infinite Flower</a>
                 <a href="lsystem.html">Flourishing L-System</a>
                 <a href="cv.html">CV</a>
-                <a href="linktree.html">LinkTree</a>
               </nav>
             </div>
         `;
